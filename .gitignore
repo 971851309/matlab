@@ -1,0 +1,14 @@
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.iso
+*.exe
+*.dll
+*.pdb
+*.obj
+*.mp4
+*.mkv
+**/*.zip
+**/*.rar
